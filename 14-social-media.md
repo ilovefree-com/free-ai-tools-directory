@@ -618,6 +618,7 @@
 
 ### AI Rizz Generator
 
+-   [DateX](https://datex.website/) - AI dating reply generator for conversation openers and replies / 2 free web generations without signing in
 -   [RIZZ AI](https://www.rizzai.ai) - 100 credits / Humorous pick-up conversations / Personalized dating advice
 -   [Wingman.live](https://wingman.live) - Uncensored AI Dating Coach / Profile Roaster / Conversation Genius
 -   [Rizz.farm](https://rizz.farm) - 7-day free trial / AI-assisted lead generation / Personalised and public content - From $49/month
