@@ -333,6 +333,7 @@
 
 ### AI Lyrics Generator
 
+-   [LyricsGenerator.io](https://lyricsgenerator.io/) - Free basic lyric generation, no sign-up / Draft song lyrics from a theme in a chosen genre and language / Optional lyrics-to-song workflow; music generation and downloads depend on account or paid benefits
 -   [Mureka](https://www.mureka.ai) - First creation free / AI music generation / Transforms lyrics and prompts into songs
 -   [AI Song Maker](https://www.aisongmaker.io) - 10 credits /month / Generate songs effortlessly / Royalty-free music creation / Cutting-edge AI technology - From $9.99/month
 -   [aiMusician.ai](https://aimusician.ai) - 25 credits/mo / AI music generation / Image to Music - From $9/month
