@@ -367,6 +367,7 @@
 
 ### Image to Video
 
+-   [ImgAI](https://imgai.ai/) - 50 credits on sign-up and 10 free image generations per day on selected models / Turn a photo into a short video with templates / Published plans and credit packs
 -   [Sora](https://sora.chatgpt.com) - Up to 3 images per day / Video generation from text / Realistic and imaginative scenes - From $20/month
 -   [Higgsfield](https://higgsfield.ai) - 25 credits free / AI-powered cinematic video generation / Create product videos from a single photo - From $9/month
 -   [JoyFun AI](https://joyfun.ai) - Unlimited Free Generations / Face Swap / Image to Video / No Sign-Up Required
