@@ -409,6 +409,7 @@
 -   [Sonnet AI](https://www.sonnetai.com) - 5 monthly recordings / No-bot audio recording / AI-generated notes - From $15/month for 40 monthly recordings
 -   [Dicte.ai](https://dicte.ai) - 120 min/month free / AI-Powered Voice Recording and Transcription / Smart Standard Meeting Analysis - From €9.92/month
 -   [Eyre](https://eyre.ai) - 10 encrypted video calls, 5 encrypted video meetings, 5 AI meeting summaries free / AI-powered summaries, tasks and transcripts / Private, encrypted EU-based meetings - From $9.95/month
+-   [Floatboat Meeting Notes from Recordings](https://floatboat.ai/audio-to-text/meeting-notes) - First 3 minutes free, no sign-up / Upload a meeting recording and get a summary, decisions and action items with owners / No bot joins the call - From $2 for 50 minutes
 
 ### AI Copilot
 

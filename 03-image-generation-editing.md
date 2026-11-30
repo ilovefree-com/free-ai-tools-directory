@@ -719,6 +719,7 @@
 -   [Pebblely](https://pebblely.com) - 40 images every month / Generate beautiful AI backgrounds / Edit generated images with AI - From US$15/month
 -   [LightX](https://www.lightxeditor.com) - 5 daily free AI credits / AI Photo Editor & Image Generator / Remove & Change Background - From $3.33/month
 -   [Meeting Backgrounds](https://www.meetingbackgrounds.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3417)- Freemium + From $15.20/month, No Refunds / Elevate your virtual presence with premium backgrounds.
+-   [Photo Background Changer AI Scene Swap](https://photo-background-changer.com/ai-background-generator) - First AI edit free / Free in-browser transparent PNG cutout for portraits / Describe a new scene, pick a preset, a solid color or blur behind a person, pet or product - From $0.50 per edit, no subscription
 
 ### AI Product Photography
 
