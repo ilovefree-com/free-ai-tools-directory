@@ -74,6 +74,7 @@
 -   [VideoAny](https://videoany.be/) - Free starter credits / Text and image to video / AI image and audio generation
 -   [DeepFake AI](https://deepfakeai.pro/) - Free starter credits / Consent-based deepfake video and face exchange / Image and music generation
 -   [Unbound AI](https://unboundai.net/) - Free starter credits / Unrestricted AI image and video generation / Optional music, voice, and sound effects
+-   [SuperVids](https://supervids.ai/) - 120 one-time welcome credits for new accounts (Google sign-in required) / Text-to-video, image-to-video, and reference-to-video generation
 
 ### AI Video Editor
 
