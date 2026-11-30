@@ -60,6 +60,7 @@
 -   [Melodusk - AI Music Maker](https://melodusk.ai/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3318)- Free Trial + From $7.90/month, No Refunds / Create any song you imagine with AI in seconds.
 -   [Create Music AI](https://createmusicai.ai/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2673)- Free Trial + From $10.49/month, Users can request a refund within 3 days of purchase only if they’ve used 200 credits or fewer / Turn text into royalty-free songs instantly.
 -   [Nafy AI](https://nafy.ai/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2997)- Free Trial + From $12.42/month, Users can request a full refund within 7 days of the initial purchase if they have generated no more than 5 songs. / Transform ideas into royalty-free, studio-quality tracks instantly.
+-   [MusicBun](https://musicbun.com/) - 3 free credits per month (1 generation, 2 song versions) / Chat to draft and edit lyrics and style, then generate songs with vocals or instrumentals - From $14.99/month
 
 ### AI Vocal Remover
 
