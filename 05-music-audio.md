@@ -218,6 +218,7 @@
 -   [ai song creator](https://aisongcreator.app) - Free 2 songs per month / 8-Min Royalty-Free AI Music / Commercial License - From $10.49/month
 -   [Voicemaker](https://voicemaker.in) - 100 conversions per week / Commercial use audio / 1,000+ AI voices in 130 languages / Custom Voice Cloning - From $5/month
 -   [Vozart AI Music & Lyrics Generator](https://vozart.ai) - 10 credits free / AI Music & Song Generation / AI Lyrics Generation / Vocal Separation / No Login Required - From $9.9/month
+-   [Stem Split AI Song Stem Separator](https://stemsplitai.com) - Free 30-second previews of all five stems (5 songs a day signed in) / Splits MP3, WAV, FLAC, M4A or OGG into vocals, drums, bass, other and instrumental - From $0.50 per song, no subscription
 
 ### AI Song Generator
 
