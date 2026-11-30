@@ -62,6 +62,7 @@
 -   [GPT Image 2 Chinese](https://gptimage2.yfyyu.com/?utm_source=ilovefree&utm_medium=directory&utm_campaign=free_ai_tools_directory) - Free signup and daily check-in credits / Chinese AI image generation / Prompt templates / Reference-image workflows
 
 ### AI Photo Editor
+- [car customization website](https://car-customizer.online/) - Car Customizer previews paint, wheels, wraps and body upgrades on a vehicle photo. One-time welcome grant: 9 credits (three 1K previews); later usage is credit-based. Project-associated submission; concepts do not verify fitment.
 
 -   [Cutout.Pro](https://www.cutout.pro) - Free 1 file processing / AI Photo & Video Editing / Automatic Background Removal / Image Enhancement & Content Generation
 -   [VSCO](http://www.vsco.co) - Free Starter plan with 15 presets & 100 Canvas credits / Photo & Video Editor / Photography Community / Brand Engagement - From $2.50/month
