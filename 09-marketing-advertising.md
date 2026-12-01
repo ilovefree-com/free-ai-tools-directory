@@ -532,6 +532,7 @@
 -   [Quick QR Art](https://textartai.com) - AI-generated QR codes Art / Legible Text Art - From $45.00 for 5,000 credits
 -   [UpTk](https://uptik.app) - 14-Day Free Trial / Automated TikTok Shop affiliate outreach / Find top affiliates & manage campaigns - From $179/month
 -   [Evangeler](https://evangeler.com) - Free / Lists Best Affiliate Programs / Free to add your program / Open Source
+-   [Marquorum](https://marquorum.com/) - Free to apply and join if approved / Affiliate network for creators to promote Agentic Services, starting with Revenue Scout.
 -   [Humanlike Writer](https://humanlikewriter.com) - 3 Articles Free / Pass AI Detection / Built for affiliate sales / No Credit Card Required - From $12/month for 10 articles
 -   [Uplodio](https://www.uplodio.com) - 7 days access, 10 Creators, 1 Campaign / Scales influencer & affiliate programs / Finds, recruits, negotiates, and manages creators - From $197/month (Up to 500 creator outreach, 20 Activated Creators)
 -   [Affpilot](https://affpilot.com) - Free 2 Info Articles & 2 Amazon Review Articles / AI Bulk Article Generation / Auto-posting to WordPress/Blogger/Medium - From $19/month
