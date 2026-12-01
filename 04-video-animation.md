@@ -74,6 +74,7 @@
 -   [VideoAny](https://videoany.be/) - Free starter credits / Text and image to video / AI image and audio generation
 -   [DeepFake AI](https://deepfakeai.pro/) - Free starter credits / Consent-based deepfake video and face exchange / Image and music generation
 -   [Unbound AI](https://unboundai.net/) - Free starter credits / Unrestricted AI image and video generation / Optional music, voice, and sound effects
+-   [Seedance AI Video Generator](https://www.seeddance.io/) - First clip free, no login needed / Text to video / Image to video / Seedance 2.5, Kling, Veo and Wan models - From $14.9/month
 
 ### AI Video Editor
 
