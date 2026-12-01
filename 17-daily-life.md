@@ -260,6 +260,7 @@
 -   [TAROT RAVEN](https://apps.apple.com/us/app/tarot-arcana/id1539747669) - Free / On-device AI Tarot Readings / Augmented Reality Features / Privacy Protection
 -   [esotericAI](https://esotericai.xyz/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3240)- Freemium + From $5/month / AI-powered tarot readings for your spiritual journey.
 -   [Diary Tarot](https://diarytarot.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2780)- Free Trial + From $2/unit, No Refunds / AI Tarot readings for daily guidance and insights.
+-   [KaelisAI](https://kaelisai.com/en/tarot) - Free online tarot readings / Choose a three-card or Celtic Cross spread and read how each card’s position relates to your question.
 
 ### AI Bible
 
