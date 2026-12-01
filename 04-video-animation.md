@@ -41,6 +41,7 @@
 -   [Kie.ai: Affordable and Stable Unofficial Sora 2 API for Text & Image to Video with Audio](https://kie.ai/sora-2) - Free Online Test / Generate AI videos from text or images / Supports HD, portrait & landscape
 -   [insMind AI Video Generator](https://www.insmind.com/ai-video-generator) - Free plan available / Turn Text & Photos into Videos / Cinematic & Realistic Videos - From $9.99/month
 -   [Funy AI: AI Video, AI Image, Face Swap](https://funy.ai/?via=toolify) - AI Video Generator / Face Swap / AI Art Generator / No Sign Up
+-   [Youmiro](https://youmiro.com) - Free to start / AI video generation from text or image with native audio / AI image generation - Freemium
 -   [Magic Hour](https://magichour.ai) - 400 credits / Generative AI Video Creation / Face Swap Video - From NT$400/month
 -   [D-ID](https://www.d-id.com) - 14-day trial / Create AI-powered talking avatars / Translate videos into multiple languages - From $14.4/month
 -   [Pictory](https://pictory.ai) - 3 video projects free trial / Turn text into engaging videos / Convert any web page into a captivating video - From $25/month
