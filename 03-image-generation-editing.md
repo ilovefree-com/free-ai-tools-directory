@@ -1571,5 +1571,4 @@
 -   [Imgkits - Top AI Image & Video Processing Tools Online](https://www.imgkits.com) - 3 free trials for image tools / AI Image & Video Editing / Watermark & Object Removal - From $6.0USD/month
 -   [AI Face Swap](https://aifaceswap.app) - Realistic Face Swaps / Easy-to-Use Interface - From $10/month
 -   [Picmava](https://picmava.com) - 10 free credits daily / AI photo enhancer / Unblur and sharpen photos / Upscale to 4K & 8K - From $7.90/month
-
-[Back to README](./README.md)
+[⬆️ Back to README](./README.md)
