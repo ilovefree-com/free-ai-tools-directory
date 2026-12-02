@@ -392,6 +392,7 @@
 -   [SubtitlesDog](https://subtitlesdog.com) - 20,000 free translation credits / AI-powered subtitle translation / Unrivaled AI accuracy - From $9.9 for 200,000 characters
 -   [JimakuAI](https://jimaku.ai) - 30 minutes free monthly / English-Japanese subtitle translation / Context-aware translations / Netflix-standard subtitle timings - From $10/month
 -   [DubVid](https://dubvid.io) - 30 seconds free translation / AI Video Translation / Voice Cloning / Lip-Syncing
+-   [VideoTranslator](https://videotranslator.co) - Free 30-second preview / Translate uploaded videos into 78 languages with AI dubbing, editable subtitles & MP4/SRT/VTT export - From $19/month
 -   [Translate This Video](https://www.translatethisvideo.com) - 5 minutes free / Video Translation & Dubbing / Voice Cloning - From $79/month
 -   [AI Video Translator](https://aivideotranslator.ai) - Free Tool / Translate Videos Instantly / Perfect Lip Sync / No Sign-Up
 -   [TranslateVideos.io](https://translatevideos.io) - 5-day free trial / Effortless Video Translation / Lip Sync / Voice Cloning - From $19.99/month
