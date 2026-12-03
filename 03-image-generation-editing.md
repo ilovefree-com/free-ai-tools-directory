@@ -18,6 +18,7 @@
 -   [Shutterstock](https://shutterstock.com) - Free for one month / Royalty-free images, photos, vectors, illustrations / Intuitive design tools & AI innovation
 -   [Icons8](https://icons8.com) - Icons, Illustrations, Photos, and Music / AI tools for image generation and editing / Design apps and plugins
 -   [Venice AI](https://venice.ai) - Free 25 text prompts & 15 image prompts daily / Private and Uncensored AI / Generate text, images, characters and code - From $18/month
+-   [Nano2Image](https://nano2image.com/) - 3 free credits on signup / AI text-prompt photo editing / Background removal / Photo combining
 -   [DeepAI](https://deepai.org) - AI Image Generator / AI Chat - From $4.99/month
 -   [Leonardo.Ai](https://leonardo.ai) - AI-driven asset generation / Style-consistency / Fine-tuned models
 -   [Krea AI](https://www.krea.ai) - Free daily generations / Image Generation / Video Generation / Image/Video Enhancement - From $8/month billed yearly
