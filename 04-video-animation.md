@@ -418,6 +418,7 @@
 -   [Wan 2.6](https://www.jxp.com/wan/wan-2-6) - Free credits for new users / AI Video Generator with Audio Sync / Precise Lip-Sync - From $10/month
 -   [AI Baby Dance](https://aibabydance.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2661)- Freemium + From $4.99, One-time, No Refunds / Turn baby photos into viral dance videos.
 -   [AI Kiss Unlimited](https://kisskh.art/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2824)- Free Trial + From $4.99, One-time, If you are not satisfied with the product, unused credits will be refunded at the corresponding amount. / Transform photos into romantic AI kissing videos.
+-   [Santa Home Cam](https://santahomecam.com) - 2 free daily static night-vision previews, one-time credit packs from $7.99 (no subscription) / Turn one empty living room or front porch photo into 8-second infrared security camera videos of Santa (with real wrapped gift & TO: NAME tag, Auto 155° Ring Doorbell Lens) or a Dec 1-24 Holiday Elf / No children's faces, 24h auto-deletion
 
 ### AI Short Video Generator
 
