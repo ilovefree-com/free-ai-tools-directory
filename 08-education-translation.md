@@ -10,6 +10,7 @@
 
 ### AI Translate
 
+-   [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) - Live translated captions and the recognized original for videos and live streams in supported Android apps / Android 11+ / Free to install with optional rewarded ads and in-app purchases
 -   [漫画翻译器](https://ichigoreader.com) - AI-driven Japanese, Chinese, and Korean translation / Supports all platforms
 -   [DeepL](https://deepl.com) - 3 non-editable file translations per month / Accurate machine translation / Text & document translation - From $8.74/month
 -   [Immersive Translate](https://immersivetranslate.com/en) - 3-Day Free Trial / Bilingual Webpage Translation / Video Subtitle and PDF Translation - From $7.00/Month
