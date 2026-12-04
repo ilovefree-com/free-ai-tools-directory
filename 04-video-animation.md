@@ -77,6 +77,7 @@
 
 ### AI Video Editor
 
+-   [LoopVideo](https://loopvideo.app) - Free browser-based video loop maker / Repeat any MP4, MOV or WebM clip with no sign-up or watermark / AI seamless bridge / Free resize, crop, reverse, GIF tools - AI from $9/month
 -   [CapCut](https://capcut.com) - AI-powered video editing / Text to speech / Auto captions
 -   [Cutout.Pro](https://www.cutout.pro) - Free 1 file processing / AI Photo & Video Editing / Automatic Background Removal / Image Enhancement & Content Generation
 -   [VSCO](http://www.vsco.co) - Free Starter plan with 15 presets & 100 Canvas credits / Photo & Video Editor / Photography Community / Brand Engagement - From $2.50/month
