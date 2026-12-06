@@ -62,6 +62,7 @@
 -   [GPT Image 2 Chinese](https://gptimage2.yfyyu.com/?utm_source=ilovefree&utm_medium=directory&utm_campaign=free_ai_tools_directory) - Free signup and daily check-in credits / Chinese AI image generation / Prompt templates / Reference-image workflows
 
 ### AI Photo Editor
+-   [EditText](https://edittext.net) - 1 free credit on sign-up / AI text replacement in JPEGs, PNGs and screenshots / Match the original font, color, size and perspective / Paid credit packs from $14.90 (no subscription)
 
 -   [Cutout.Pro](https://www.cutout.pro) - Free 1 file processing / AI Photo & Video Editing / Automatic Background Removal / Image Enhancement & Content Generation
 -   [VSCO](http://www.vsco.co) - Free Starter plan with 15 presets & 100 Canvas credits / Photo & Video Editor / Photography Community / Brand Engagement - From $2.50/month
