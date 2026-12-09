@@ -14,6 +14,7 @@
 -   [Clipto.AI](https://clipto.com) - 7-day free trial / AI Transcription / 99% transcription accuracy / 99+ languages supported - From $8.99/month
 -   [Heidi Health](https://www.heidihealth.com) - Free with 10 Pro actions / Transcribes visits & generates notes / Custom templates / Multilingual - From $99/month
 -   [Klangio](https://klang.io) - 20 seconds free / Transcribe Music into Notes / Create Sheet Music, TABs, MIDI and MusicXML
+-   [LinkToText](https://linktotext.co) - Free 10 credits / Turn Instagram Reels, TikTok, YouTube and podcast links into accurate text in 50+ languages / No extension, no download - From $16.99/month
 -   [Krisp](https://krisp.ai) - Free 60 min/day Noise Cancellation & 2 AI notes/day / Noise Cancellation / AI Note Taker - From $16/month
 -   [Tactiq](https://tactiq.io) - 10 transcripts / mo & 5 AI credits / mo / Bot-free real-time transcripts / AI summaries & action items / Actionable workflows - From $8/month
 -   [Descript](https://www.descript.com) - 1 transcription hour free / Edit videos & podcasts by typing / AI editing tools - From $24/month
