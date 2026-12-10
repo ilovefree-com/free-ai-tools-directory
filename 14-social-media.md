@@ -73,6 +73,7 @@
 
 ### AI Social Media
 
+-   [UndoSocial](https://undosocial.io/) - Free: remove up to 50 items per day, or sign up to raise the daily limit to 100 / Clears old social media activity in bulk from the browser you already use / Never asks for your social media password - Pro from $4.89/month with annual billing
 -   [CommentGuard](https://commentguard.io) - Free 7-day trial / AI-powered comment moderation / AI-powered responses / No credit card required - From $29/month
 -   [ContentStudio](https://contentstudio.io) - 14 days free trial / Unified Social Media Management / AI-powered Content Creation / Plan, Schedule & Analyze Socials - From $19/month for 5 social accounts
 -   [HyperClapper](https://hyperclapper.com) - 14-day free trial, 3 posts/month / AI Comment/Reply / Dwell Time - From $39/month
