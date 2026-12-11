@@ -10,6 +10,7 @@
 
 ### AI Transcription
 
+- [AnyScript](https://anyscript.app/) - Free tier for supported short videos up to 10 minutes / Timestamped transcripts from YouTube, TikTok and Instagram Reels / TXT, SRT and VTT exports
 -   [Otter.ai](https://otter.ai) - 300 monthly transcription minutes / AI meeting assistant records, transcribes and summarizes in real time / Otter AI Chat - From $16.99/month
 -   [Clipto.AI](https://clipto.com) - 7-day free trial / AI Transcription / 99% transcription accuracy / 99+ languages supported - From $8.99/month
 -   [Heidi Health](https://www.heidihealth.com) - Free with 10 Pro actions / Transcribes visits & generates notes / Custom templates / Multilingual - From $99/month
