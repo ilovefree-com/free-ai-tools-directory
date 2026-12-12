@@ -547,6 +547,7 @@
 
 ### AI Tiktok
 
+-   [ExportTok](https://exporttok.com) - Export up to 2,000 TikTok comments for free / Paste a TikTok video link and download comments as CSV or Excel, including replies / No TikTok sign-in
 -   [Gloda](https://www.gloda.vip/en) - Free access / TikTok Market Insights / Winning Product Selection / Creator Matching
 -   [CUT3](https://www.cut3.ai) - Try for free / AI video generation / Short-form content creation / Automated video editing - From $19.99/month
 -   [Pipiads](https://www.pipiads.com) - Trial 500 Credits / TikTok Adspy / Facebook Ad Spy / Winning Products - From $69/month
