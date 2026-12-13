@@ -204,6 +204,7 @@
 -   [ChatPlayground AI](https://chatplayground.ai/) [](https://free.ilovefree.com/link/3396)- Free Trial + From $14/month, No Refunds / The #1 Platform for Comparing AI Models
 -   [Unify AI](https://unifycore.ai/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3264)- Freemium + From $7.64/month, No Refunds / One AI platform for all your creative needs.
 -   [Omni One](https://app.omni1.ai/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2955)- Freemium + From $20/month, No Refunds / Access 350+ AI models in one place for $20/month.
+-   [Offo](https://offo.dev) - Free to browse / AI tools directory to find AI tools for writing, images, video, coding, research, and more / Free plan for 3 tool submissions
 
 ### Other
 
