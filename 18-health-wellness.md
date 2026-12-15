@@ -59,6 +59,7 @@
 -   [Instakal](https://instakal.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2853)- 100% Free / Snap your meal, know your nutrition instantly.
 -   [fuelOS](https://fuelos.site/?utm_source=ilovefree&utm_medium=directory&utm_campaign=web2app) [](https://free.ilovefree.com/link/3508)- Freemium + From $9.99/month / Know what you eat. Effortlessly.
 -   [Telo](https://blynkai.app/telo/) - Free / AI wellness companion for iPhone / Apple Health context and event logging / Readiness, recovery, sleep trends / Not a medical diagnosis tool
+-   [Health Vietnam](https://healthvietnam.com/en/ai-agent) - Free forever / 5 installable AI Agent Skills (SKILL.md) + zero-auth Remote MCP server (https://healthvietnam.com/mcp) / 41 browser-private clinical calculators & 15-language evidence-based health directory (CC BY 4.0) / Informational, non-diagnostic
 
 ### AI Mental Health
 
