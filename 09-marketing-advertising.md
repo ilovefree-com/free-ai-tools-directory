@@ -179,6 +179,7 @@
 -   [Kensaku AI](https://kensakuai.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2544)- 3 days free trial + From $99/month, No Refunds / 100+ SEO Optimized pages in1 click
 -   [Opttab](https://opttab.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2538)- Freemium + From $17/month, No Refunds / Manage your visibility and presence in AI models.
 -   [TryRankSense](https://tryranksense.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3056)- Freemium + From $29/month, No Refunds / AI tells you what to fix first.
+-   [AppliedAgents AI Visibility Checker](https://www.appliedagents.com.au/ai-visibility-checker/) - Free score and summary without email / See which local businesses and sources appear in answers to six customer questions / Name and email required for the free detailed report
 
 ### AI Sales Assistant
 
