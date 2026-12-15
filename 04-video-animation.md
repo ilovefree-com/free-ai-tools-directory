@@ -126,6 +126,7 @@
 -   [LightX](https://www.lightxeditor.com) - 5 daily free AI credits / AI Photo Editor & Image Generator / Remove & Change Background - From $3.33/month
 -   [Clipfly](https://www.clipfly.ai) - All-in-one AI video editor / Easy video creation and editing / AI-powered video enhancement
 -   [FireCut AI](https://firecut.ai) - 7-day free trial / Silence cutting / Captions / Zoom cuts - From $19/month
+-   [Object Remover](https://objectremover.online/) - Free to try without sign-up, 10 free credits on sign-up / Remove people, logos, text & watermarks from videos and images / AI tracking across every frame / Keeps original audio - From $3 for 30 credits
 -   [VibrantSnap](https://www.vibrantsnap.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3315)- Freemium + From $7/month / Turn screen recordings into polished videos 10x faster.
 
 ### AI Animation Generator
