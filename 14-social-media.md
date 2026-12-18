@@ -547,6 +547,7 @@
 
 ### AI Tiktok
 
+-   [TikInsights](https://tikinsights.com) - Free TikTok web tools / Thumbnail downloader / Caption extractor
 -   [Gloda](https://www.gloda.vip/en) - Free access / TikTok Market Insights / Winning Product Selection / Creator Matching
 -   [CUT3](https://www.cut3.ai) - Try for free / AI video generation / Short-form content creation / Automated video editing - From $19.99/month
 -   [Pipiads](https://www.pipiads.com) - Trial 500 Credits / TikTok Adspy / Facebook Ad Spy / Winning Products - From $69/month
