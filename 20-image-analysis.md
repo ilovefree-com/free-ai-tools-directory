@@ -103,6 +103,7 @@
 
 ### AI Image Segmentation
 
+-   [LayersAI](https://layersai.org) - 1 free 1K split/day (3 layers, no signup) / Layered PSD export / Transparent PNG layers - Credits from $5
 -   [FlyPix AI](https://flypix.ai) - BasicFree/ 1 user seat / One Time 10 Credits / Detect objects and segment land on earth observation data / No AI or Machine Learning knowledge required - From €50/month
 -   [Meta AI Demos](https://aidemos.meta.com) - Interactive Media Segmentation / Animated Drawings / AI-Generated Audio Stories
 -   [Ultralytics](https://www.ultralytics.com) - 20GB Storage free / Build, train, and deploy Vision AI models / No-code platform - From $20/month
