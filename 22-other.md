@@ -241,6 +241,7 @@
 -   [Findjobit](https://findjobit.com) - Free job posting / IT job board / Find & post IT jobs in Latin America
 -   [ContractWorks](https://axdraft.com) - Free trial / All-in-one contract lifecycle management / Modular CLM / Advanced search & OCR - From $700/month for unlimited users
 -   [Upwex.io](https://upwex.io) - Free Trial / AI-Powered Proposal Generator / Job Rating / Job Score - From $4.99/month
+-   [TarotAI](https://tarotai.art/) - Free daily AI tarot reading / Chat with the reader and follow-up questions / Custom 78-card decks - From $9.90/month
 -   [Email Tracker](https://emailtracker.cc) - 20 Invisible Tracker Emails free / Know When Your Emails Are Opened / Automated Follow-up Reminders / Detailed Click Insights - From $3.99/month
 -   [ClickSEO](https://www.clickseo.io) - 75 free clicks / Boost Organic Clicks and Rankings / Generate real organic traffic from keywords - From $30/month
 -   [Nervous System Quotient (NSQ) Self-Assessment](https://assessment.nsmastery.com) - Free Self-Assessment / Personalized suggestions for evidence-based protocols / Manage burnout, anxiety, & emotional reactivity
