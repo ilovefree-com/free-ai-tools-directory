@@ -475,6 +475,7 @@
 
 ### AI Subtitle Generator
 
+-   [AutoCaptions](https://autocaptions.org) - Free 720p exports up to 10 min and SRT/VTT downloads / Video stays in browser / Custom caption styles - From $9.99/month
 -   [CapCut](https://capcut.com) - AI-powered video editing / Text to speech / Auto captions
 -   [Kapwing](https://kapwing.com) - Free 10 min auto-subtitling / AI-powered video creation / Collaborative editing - From $24/month
 -   [Clideo](https://clideo.com) - Video editor / Compress video / Add subtitles - From $6/month
