@@ -280,6 +280,7 @@
 -   [Kodezi](https://kodezi.com) - Free 50 credits / Auto-corrects code / Auto-generates code - From $6.99/month
 -   [CodeBanana](https://www.codebanana.com) - 30 agent requests free / Real-time collaborative coding / Project-aware AI - From $36/month
 -   [DevLensPro](https://www.devlens.pro/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3035)- Freemium + From $11.95/month / Point at UI elements, let Claude fix code automatically.
+-   [Super Agent](https://super-agent.team/) - Free plan / Always-on AI agent that hands your requests to Claude Code, Codex or Grok on your own computers / Task board, schedules, web, WeChat and Telegram - From $14.90/month
 
 ### No-Code&Low-Code
 
