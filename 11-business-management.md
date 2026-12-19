@@ -10,6 +10,7 @@
 
 ### AI CRM
 
+-   [WAContactSaver](https://wacontactsaver.com) - Free export of up to 10 contacts / Single WhatsApp group / Excel export - Pro $13.99/month
 -   [HubSpot](https://hubspot.com) - Marketing, Sales, Service, and CRM software / AI-powered platform - From SGD 1,120/mo (includes 3 seats)
 -   [Salesforce Platform](https://force.com) - 30-day trial / Unifies Data, AI, CRM, Development, and Security / Low Code Development / Automation - From $25/user/month
 -   [Attio](https://attio.com) - 14-day free trial / AI-native CRM / Adaptive data model / Powerful automations & reporting
