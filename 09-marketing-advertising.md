@@ -380,6 +380,7 @@
 
 ### AI Advertising
 
+-   [Ads Library Saver](https://adslibrarysaver.com) - 100% Free Forever Chrome extension / Save Facebook, TikTok, YouTube, X and LinkedIn ads to Google Drive / Free video download tools
 -   [Creatify](https://creatify.ai) - 10 credits/mo (~2 videos) / AI Video Ads / AI Avatar / No credit card required - From $33/mo
 -   [AdCreative.ai](https://www.adcreative.ai) - Generate ad creatives / AI product photoshoots / Detailed competitor insights - From $25/month
 -   [Pipiads](https://www.pipiads.com) - Trial 500 Credits / TikTok Adspy / Facebook Ad Spy / Winning Products - From $69/month
