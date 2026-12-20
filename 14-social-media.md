@@ -73,6 +73,7 @@
 
 ### AI Social Media
 
+-   [Threads Scraper](https://threadsscraper.com) - 10 rows per export for free / Threads posts and replies / CSV export
 -   [CommentGuard](https://commentguard.io) - Free 7-day trial / AI-powered comment moderation / AI-powered responses / No credit card required - From $29/month
 -   [ContentStudio](https://contentstudio.io) - 14 days free trial / Unified Social Media Management / AI-powered Content Creation / Plan, Schedule & Analyze Socials - From $19/month for 5 social accounts
 -   [HyperClapper](https://hyperclapper.com) - 14-day free trial, 3 posts/month / AI Comment/Reply / Dwell Time - From $39/month
