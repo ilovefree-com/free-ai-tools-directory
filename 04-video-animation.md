@@ -182,6 +182,7 @@
 -   [Paper Animator](https://paperanimator.art/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2685)- Freemium + From $4.99, One-time, Users can request a refund within 7 days of purchase: subscriptions get a pro-rated refund (or full if no credits used) / Turn images into paper animations.
 -   [Uthana](https://uthana.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2786)- Freemium + From $10/month / Generate motion on any character, from prompt to production.
 -   [Recapo.ai](https://recapo.ai?from=ilovefree-free-ai-tools-directory) - Freemium / AI long-to-short video editor / Script, subtitle, voiceover, and chat-based editing for publish-ready short videos
+-   [Headbop Creator](https://headbopcreator.com/) - Free / 2D headbop animation maker with 29 original characters and 4 copyright-free beats / AI Photo-to-2D Avatar and AI Headbop Video modes (10 free credits on sign-in) / export watermark-free GIF, WebM, MP4, or transparent PNG - Optional one-time credit packs ($4.99/$12.99/$29.99)
 
 ### AI Video Enhancer
 
