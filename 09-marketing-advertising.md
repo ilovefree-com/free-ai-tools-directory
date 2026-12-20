@@ -323,6 +323,7 @@
 
 ### AI Lead Generation
 
+-   [GMaps Lead Finder](https://gmapsleadfinder.com) - 500 free starter credits / Google Maps business search / No Google API key needed - Credit packs from $15
 -   [GetProspect](https://chromewebstore.google.com/detail/email-finder-getprospect/bhbcbkonalnjkflmdkdodieehnmmeknp) - Free monthly credits / Email Finder / Bulk email finder / CRM contact management - From $49/month
 -   [Instantly.ai](https://instantly.ai) - 1000 Uploaded Contacts, 5000 Emails Monthly / Automated Outreach / Deliverability Network / Lead Database - From $37/month
 -   [Clay](https://www.clay.com) - 1.2K credits/year free / 100+ data providers / web scraping / AI message drafting - From $149/month
