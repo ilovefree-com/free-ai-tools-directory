@@ -221,6 +221,7 @@
 
 ### AI Song Generator
 
+-   [AI Birthday Song](https://aibirthdaysong.com) - Free lyrics and 20-second song preview / Personalized 45-second birthday song / Name in chorus - One-time $6.99 for full song, no subscription
 -   [Suno](https://suno.com) - 10 songs daily / AI Music Generation / 12-Stem WAV Export - From $8/month
 -   [Mureka](https://www.mureka.ai) - First creation free / AI music generation / Transforms lyrics and prompts into songs
 -   [Udio](https://www.udio.com) - / AI Music Generation / AI-powered Music Editing & Export / -
