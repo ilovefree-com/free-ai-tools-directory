@@ -10,6 +10,7 @@
 
 ### AI OCR
 
+-   [PhotoToText](https://photototext.ai) - Free browser-local OCR and PDF tools / Extract text from images, screenshots and scanned PDFs / No upload needed - Credit packs for higher limits
 -   [PDNob Image Translator](https://www.tenorshare.com/products/free-ai-image-translator.html) - / Translate image with OCR / Translate to 100+ Languages - From $15.95/month with 100 AI credits
 -   [jpgtotext.com](https://www.jpgtotext.com) - Free 3 images / Extract Text from Images / Accurate OCR / Multi-Language Support / No Sign-Up required - $3.5 for 50 images
 -   [LightPDF](https://lightpdf.com) - 3 files/day / PDF Editor / PDF Converter / AI Chat - From $2.77/month
