@@ -179,6 +179,7 @@
 
 ### AI Fitness
 
+-   [ShapePeek](https://shapepeek.com) - Free browser tools / Compare body proportions in 2D and 3D / Overlay before-and-after progress photos / Optional AI photo previews and dress try-ons - From $5.99 one-time for 8 credits
 -   [Planfit](https://planfit.ai) - AI-powered personalized workout plans / AI trainer for real-time coaching / Detailed exercise guides
 -   [NEUROFIT App](https://neurofit.app) - 3-day free trial / Nervous System Reset / Somatic Exercises - From $10.42/month
 -   [MyVeloFit](https://myvelofit.com) - One Fit Upload/ Week / AI-powered bike fitting / Virtual Fit First Sizing - From $75.00/Year
