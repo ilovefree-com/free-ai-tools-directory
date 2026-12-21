@@ -1446,6 +1446,7 @@
 
 ### AI Text Message Generator
 
+-   [ReplyPick](https://replypick.com) - 5 generations a day free / Three editable replies to a message or chat screenshot / Cross-language replies / No account required - From $2.99 one-time for 25 generations or $7.99/month unlimited
 -   [Mtalkz](https://mtalkz.com) - Up to 50,000 Free SMS, 5,000 WhatsApp & 5,000 RCS credits / Bulk SMS / WhatsApp API / RCS Messaging - From ₹ 0.115/sms for 50,000 SMS
 -   [HowToReplyTo](https://howtoreplyto.com) - Free / Creative AI replies / Context-specific replies / Advanced filtering - From $1.99/mo
 -   [Winggg](https://winggg.com) - 5 Uses Free / Personalized Conversation Starters / Message Replies / IRL Dating Assistance - From $2.99/week
