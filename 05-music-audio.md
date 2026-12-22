@@ -272,6 +272,7 @@
 -   [MemoTune](https://memotune.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3345)- 30 days free trial + From $9.90/month / Make music creation effortless with an AI Song Generator
 -   [AI Song Makerv1.3.0](https://www.aisongmaker.io/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3003)- Free Trial + From $14.99/month, Users can request a refund within 7 days if they created fewer than 5 songs. / Create royalty-free songs effortlessly with AI
 -   [MuseGen](https://musegen.org/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2664)- 30 days free trial + From $9.50/month, No Refunds / Turn ideas into full-length songs with AI.
+-   [Our Gift Song](https://ourgiftsong.com) - Free lyric drafting, 6 full-length studio demos, 30-person no-login co-write and friend vote / Personalized AI gift songs from memories and up to 4 Polaroid photos / Peel & Play reveal page and MP3 download - One-time packs from $14.99, no subscription
 
 ### AI Sound Effect Generator
 
