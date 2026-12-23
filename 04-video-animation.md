@@ -1101,6 +1101,7 @@
 -   [imini AI](https://imini.com) - 20 daily chat rounds / Super AI Agent / AI Slides / Deep Research - From US$4.17/month
 -   [Sora2 AI](https://sora-2.run) - 16 Credits/day / Text & Image to Video / Audio generation / - From $20.93/month
 -   [Viddo-Veo3 AI Video Generator](https://viddo.ai) - AI video generator / Text-to-Video and Image-to-Video / Cinematic Ultra-HD videos - From $0.17 per video
+-   [MartLLM](https://martllm.com) - No free tier (pay-as-you-go, credit never expires) / Product page to JSON / AI product shots and ad video / Quoted cost ceiling per call, failed job not billed - From ~$0.01 per image, ~$0.05 per 5s video
 
 ### AI GIF Generator
 
