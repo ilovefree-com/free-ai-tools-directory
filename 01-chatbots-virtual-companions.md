@@ -13,6 +13,7 @@ I Love Free
 👉 **[iLoveFree.com](https://www.ilovefree.com/free-ai-tools/chatbots-virtual-companions/)** is your ultimate directory for free AI tools. Helping you save money on subscriptions.
 
 ### AI Chatbot
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up from Seb AI Inc / Free S1 Mini, S1, S1 Pro, S2 Coder and S3 / Premium S4 and S4.1 / API, tools and reasoning - Free
 
 -   [ChatGPT](https://chatgpt.com) - Free / Engaging conversations / Automate tasks / Real-time data from the web - From $20/month
 -   [Chaport](https://chaport.com) - Free 2 operators / Live Chat / Chatbots / Knowledge base - From $29/month
