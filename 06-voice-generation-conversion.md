@@ -75,6 +75,7 @@
 -   [Synthesia](https://www.synthesia.io) - Free 3 minutes of video/month / Create AI videos from text / 230+ AI Avatars - From $18/month (billed yearly)
 -   [Deepgram AI Voice Generator](https://deepgram.com/ai-voice-generator) - Natural-sounding text to speech / Human-like voices / Low-latency
 -   [ElevenLabs](https://elevenlabs.io) - 10k credits/month / Realistic Text to Speech / AI Voice Generation - From $5/month
+-   [Lovevoice](https://lovevoice.ai/) - Text to Speech / nearly 300 voices in 70+ languages / adjustable speed and pitch / MP3 export
 -   [Aidocmaker.com](https://aidocmaker.com) - 10 Documents, Presentations, Spreadsheets per month free / AI Document Creation / AI Presentations / No Signup - From CNY ¥66/month
 -   [Dubbing AI](https://dubbingai.io) - Free rotating voices / Real-time AI voice changer / Soundboard
 -   [Resemble AI](https://www.resemble.ai) - Free trial / AI Voice Generation / Voice Cloning / Deepfake Detection - From $5/month
