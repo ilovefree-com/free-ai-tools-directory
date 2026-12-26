@@ -134,6 +134,7 @@
 -   [Codia AI](https://codia.ai) - Free 5 AI Transform Credits per month / AI-driven design and development / Convert screenshots, PDFs, and webpages to Figma designs and code - From $15/month
 -   [MyLens.AI](https://mylens.ai) - Free / Generates timelines from any topic / Transforms content into interactive visuals (mindmaps, tables, etc.)
 -   [BlackInk AI](https://blackink.ai) - Free 3 generations / AI Tattoo Generator / Design Unique Tattoo Ideas
+- [PayasaTattoo](https://payasatattoo.shop/) - Free: 3 generations/day, no sign-up / AI tattoo design / Chicano and payasa tattoo concepts
 -   [The New Black AI](https://thenewblack.ai) - 3 free credits / AI Clothing Fashion Design / Community of Creators - From $5.00 for 40 credits
 -   [MockFlow](https://mockflow.com) - 1 wireframe project & 100 AI credits / Online Wireframing / AI-powered Design / Real-time Collaboration - From $3/month
 -   [ArchiVinci](https://www.archivinci.com) - Exterior, Interior & Masterplan Renderings With AI / Transform your sketches into hyper-realistic renders - From $50/month
