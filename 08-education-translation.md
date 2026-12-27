@@ -712,6 +712,7 @@
 
 ### AI Quizzes
 
+-   [AI Cert Exams — Claude Certification Prep](https://aicertexams.com/) - Completely Free / Practice exams, study guides, and mock tests for Anthropic Claude Certifications (CCA-F, CCAR-F, CCA-P, CCDV-F, CCD-P) / Instant explanations, no signup required
 -   [TripleTen Career Aptitude Test](https://tripleten.com/tools/career-aptitude-test) - Free Career Aptitude Test / Personalized IT career recommendations / Job or 100% money-back guarantee / No registration required - From $222/month
 -   [Achievable](https://achievable.me) - Get started for free / Personalized learning / Flexible studying / Guaranteed success
 -   [Yay! Forms](https://yayforms.com) - 7 days free trial / AI-powered insights / Create high-converting forms - From $9/month billed yearly for 200 responses
