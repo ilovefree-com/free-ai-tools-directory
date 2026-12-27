@@ -1080,6 +1080,7 @@
 -   [Pietra](https://www.pietrastudio.com/ai-tools/ai-t-shirt-generator) - Unlimited AI t-shirt designs / AI T-shirt Design Generator / Customizable Free Templates / No registration needed to generate designs - From $49/month (billed yearly)
 -   [Paul & Ty's Clothes on the Fly](https://paulandty.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2868)- Freemium + From $10/month, View Policy / AI custom design, print-on-demand clothing, from your idea to your closet.
 -   [TeeDIY](https://www.teediy.com/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/2699)- 100% Free / Turn your idea into a custom tee instantly.
+-   [TshirtDesignAI](https://tshirtdesignai.com) - Free trial (2 credits on sign-up) / AI t-shirt design generator from text or image / Live shirt preview & 300 DPI transparent PNG export - From $19/month
 
 ### AI Manga Generator
 
