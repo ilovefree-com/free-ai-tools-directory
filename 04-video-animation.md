@@ -167,6 +167,7 @@
 -   [Cartwheel](https://getcartwheel.com/home) - 150 Spins / mo / AI-powered 3D animation / Smooth motion combining / Character creation & upload - From $39/month
 -   [Animaker](https://www.animaker.com) - Free 3 Video Downloads/mo / AI-Powered Video Creation / Custom Character Builder - From $15/month
 -   [Webcam Motion Capture](https://webcammotioncapture.info) - Free full tracking features (with UI) / High Quality Hand and Finger Tracking with Only Webcam / No Expensive Devices Needed for VTubing / Comprehensive Facial and Body Tracking - From $1.99/month
+-   [LiveGen VTuber Maker](https://livegen.ai/tools/live-vtuber-maker) - Free unlimited use of built-in avatars with a watermark / Use a webcam to animate a Live2D avatar in a browser and capture the window in OBS. Custom AI rigging costs credits.
 -   [Rapport](https://www.rapport.cloud) - Unlimited sessions of up to 20 minutes each / Create, animate, and deploy interactive characters / AI-driven digital characters - From $0.08 per minute
 -   [Uthana](https://uthana.com) - 20 seconds of animations free per month / AI for 3D character animation / Text or video prompts / Supports Maya, Blender, Unreal, Unity
 -   [AI Animate Image](https://www.aianimateimage.org) - 30 free credits / Turn images into stunning animations / Professional AI Photo Animation Quality / - From $4.9/month
