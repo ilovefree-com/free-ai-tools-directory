@@ -9,6 +9,7 @@
 > Find free AI transcription, voice generation, and text-to-speech tools. Create and transform audio content at no cost.
 
 ### AI Transcription
+-   [Sum](https://sumtranscribe.com/) - Free 1 file/day (up to 30 min & 20 MB; no account required) / AI audio and video transcription / Speaker labels, timestamps, TXT, SRT, VTT, and Markdown summary exports - From $9.99/month
 
 -   [Otter.ai](https://otter.ai) - 300 monthly transcription minutes / AI meeting assistant records, transcribes and summarizes in real time / Otter AI Chat - From $16.99/month
 -   [Clipto.AI](https://clipto.com) - 7-day free trial / AI Transcription / 99% transcription accuracy / 99+ languages supported - From $8.99/month
