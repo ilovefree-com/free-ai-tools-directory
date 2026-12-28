@@ -266,7 +266,6 @@
 -   [BrainDeck](https://apps.apple.com/app/id6476791990) - AI-powered flashcard creation / Gamified study sessions / Smart scheduling - From $2.99/week
 -   [Cotton for Students](https://www.heycotton.app/for/students) - 1,000 free credits once at sign-up, no card / AI study assistant in a Chrome side panel / Explains lectures and pages / Flashcards, quizzes & deadline tracking - From $15/month
 
-
 ### AI Language Learning
 
 -   [ELSA Speak](https://elsaspeak.com) - 3 free scenarios / Improve English pronunciation / AI-powered English speaking coach / Real-world conversations - From $13.33/month
