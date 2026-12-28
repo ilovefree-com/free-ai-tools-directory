@@ -264,6 +264,8 @@
 -   [BloomNote](https://www.bloomnote.me) - Upload up to 2 sources, 5 AI chat messages free / Notes, flashcards, quizzes, podcasts / Summarizes resources / AI chat - From $12/month
 -   [Jungle](https://wisdolia.com) - Free 10 times per month / Generate AI flashcards & multiple choice questions / Export cards to Anki - From $4/month
 -   [BrainDeck](https://apps.apple.com/app/id6476791990) - AI-powered flashcard creation / Gamified study sessions / Smart scheduling - From $2.99/week
+-   [Cotton for Students](https://www.heycotton.app/for/students) - 1,000 free credits once at sign-up, no card / AI study assistant in a Chrome side panel / Explains lectures and pages / Flashcards, quizzes & deadline tracking - From $15/month
+
 
 ### AI Language Learning
 
