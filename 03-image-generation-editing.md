@@ -10,6 +10,7 @@
 
 ### AI Image Generator
 
+-   [AI Christmas Photo](https://christmasphoto.net/) - 2 free credits per UTC day / Personalized Christmas portraits from individual or family reference photos
 -   [Adobe](https://adobe.com) - Free trial / Creativity & Design / PDF & E-signatures
 -   [Freepik AI Image Generator](https://www.freepik.com/ai/image-generator) - 20 generations per day / Real-time AI image generation / Photorealistic image generation / Image upscaling
 -   [MiriCanvas](https://www.miricanvas.com) - Free for 2 weeks / AI-powered design / Advanced photo editing tools
@@ -276,6 +277,7 @@
 
 ### AI Image Enhancer
 
+-   [Enhance My Photo](https://enhancemyphoto.net/) - 10 free credits per day for signed-in users / AI photo upscaling, sharpening, and restoration
 -   [Imgupscaler AI](https://imgupscaler.ai) - Unlimited Free / Upscale Image / Sharpen Photo / Increase Quality / No Login or Sign Up required
 -   [ImgUpscaler](https://imgupscaler.com) - 20 free credits per month / AI Image Upscaler / Batch Process / No Account Required - From $3.9/month
 -   [insMind AI Image Enhancer](https://www.insmind.com/ai-image-enhancer) - Free / AI Photo Enhancer / Upscale to 8K Resolution - From $5.83/month
