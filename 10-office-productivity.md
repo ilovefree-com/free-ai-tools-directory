@@ -1168,6 +1168,7 @@
 -   [Alphamoon](https://alphamoon.ai) - AI-based Intelligent Document Automation / Automated document reading and classification / Data extraction
 -   [ASSIST.biz](https://www.assist.biz) - Free 30 Pages / Automate data entry / E-invoice Compliant - From $8/month
 -   [Doctly.ai](https://doctly.ai) - 50 free pages / Accurately extracts text, tables, figures, and charts / Converts PDFs to structured markdown / Preserves original formatting - From $0.02/page
+-   [COA to Excel](https://coatoexcel.com) - 5 free COA pages on email sign-in, free sample presets & blank Excel log template / Extract lab Certificate of Analysis PDFs, scans, and photos into Excel & LIMS CSV with out-of-spec red flags, dry-basis checks, and ND qualifier preservation - From $9.99 one-time credit pack
 -   [Intics](https://www.intics.ai) - Free Trial available / Speed up document processing to transform data into insights / Process 100% of any document format (printed, handwritten, structured, unstructured)
 -   [Rossum](https://rossum.ai) - 14-Day Trial / AI Document Processing / Automate Transactional Workflows / Increase Accuracy - From $18,000 per year
 -   [Leader Menu](https://leadermenu.com) - AI Menu Conversion / Easy Management - From $8.34/month
