@@ -58,6 +58,8 @@
 -   [WeFIRE](https://wefire.io) - Personalized AI Copilot / Comprehensive Financial Analysis - From $8.99/month
 -   [PropelRx](https://www.propelrx.ai/?ref=ilovefree&utm_source=ilovefree&utm_medium=referral) [](https://free.ilovefree.com/link/3414)- Freemium + From $99/month, No Refunds / AI-powered fundraising readiness platform for Series A and Series B founders
 
+-   [SheetParser](https://sheetparser.com) - 5 free pages on email sign-in (all formats, scans included) / Convert digital and scanned PDF bank or credit card statements to 4-tab Excel, CSV, Xero CSV, and QuickBooks (.QBO/.IIF) with row-by-row balance verification - From $9.90 one-time pass
+
 ### AI Investing
 
 -   [AInvest](https://www.ainvest.com) - AI Stock Screener / AI-Powered Stock Analysis / Real-Time Stock Data - From $9.90/month
