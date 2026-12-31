@@ -376,6 +376,7 @@
 -   [Hexomatic](https://hexomatic.com) - 7-day free trial / Web Scraping / Workflow Automation / AI Work Automation - From $20/mo
 -   [ExtractG2](https://chromewebstore.google.com/detail/scrape-g2-reviews-and-dow/hfagedjelfincfbpghapdmndlppenbnm) - Free / Instant G2 review extraction / AI-powered review summaries / No Login or Sign Up required
 -   [Instant Data Scraper](https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah) - Free / AI-powered data extraction / Export to Excel/CSV
+-   [HProxy MCP](https://hproxy.com/proxies-for-ai-agents) - Three free tools with no key and no account / Free proxy list, proxy checker and IP lookup for AI agents / Model Context Protocol server for Claude, ChatGPT and Cursor
 
 ### AI Testing
 
